@@ -1,0 +1,93 @@
+# Project: Space Mission – Rescue the Astronaut!
+
+**Difficulty:** Medium  
+**Time Limit:** 45 Minutes  
+**Language:** Python
+
+### Problem Statement
+
+You are required to develop a Python-based Space Mission Control System to rescue an astronaut stranded in space.
+
+Your program should begin with a mission control login system where the player gets a maximum of three attempts to enter the correct mission code (`SPACE2026`). Use a `while` loop to manage the login attempts. If the player enters the correct code, the mission should begin; otherwise, the program should terminate after three incorrect attempts.
+
+Once logged in, display a 4 × 4 space grid representing the search area. Use **nested for loops** to generate the grid. Each cell should display its row and column coordinates, and one randomly selected or predefined cell should represent the astronaut's location using the symbol `A`.
+
+Next, create a rescue challenge where the player must guess the correct row and column to locate the astronaut. The player should get a maximum of five attempts. Use a `while` loop to manage the attempts. If the coordinates are incorrect, provide appropriate hints, such as whether the player needs to try a higher or lower row or column. If the correct coordinates are entered, display a successful rescue message.
+
+After the rescue challenge, generate a mission performance report displaying the number of attempts used, whether the mission was successful, and the final score. Use a separate function called `calculate_score()` to calculate the score according to the following rules:
+
+- 1 attempt: 100 points
+- 2 attempts: 80 points
+- 3 attempts: 60 points
+- 4 attempts: 40 points
+- 5 attempts: 20 points
+- Mission unsuccessful: 0 points
+
+### Programming Requirements
+
+1. Use both `for` and `while` loops.
+2. Implement nested loops to generate the space grid.
+3. Use functions to divide the program into meaningful sections.
+4. Use function parameters and return values wherever appropriate.
+5. Use conditional statements to handle different situations.
+6. Use `break` wherever required to terminate a loop.
+7. Display clear and user-friendly messages throughout the program.
+
+**Additional Challenge:** Make sure your program handles invalid coordinates and does not crash if the player enters an incorrect value.
+
+
+
+
+
+
+
+
+
+=========================================================================================================================================================================================
+
+
+
+# AI Collaboration Challenge: Become a Code Tester!
+
+You have completed your Space Mission – Rescue the Astronaut project. Now, your task is to use an AI tool as your coding assistant to test and improve your program.
+
+### Your Task
+
+**Step 1: Ask AI to generate test cases.**
+
+Copy and paste your completed Python code into an AI tool and use the following prompt:
+
+" I have developed a Python project called Space Mission – Rescue the Astronaut. Please act as a software tester and review my code. Generate at least 8 different test cases to check whether my program works correctly. Include normal inputs, incorrect inputs, boundary conditions and unusual situations. For each test case, tell me what input I should provide and what the expected output should be. Do not rewrite my complete program or provide corrected code yet. I want to test it myself first."
+
+**Step 2: Test your program.**
+
+Run your program using the test cases suggested by AI. Check whether the actual output matches the expected output.
+
+**Step 3: Identify errors.**
+
+If any test case fails, identify what went wrong. Try to understand the reason before asking AI for further help.
+
+**Step 4: Ask AI for improvement suggestions.**
+
+Use the following prompt:
+
+"Some of the test cases you suggested are failing in my program. Please examine my code and help me identify the logical errors. Give me hints about which part I should correct, but do not rewrite the entire program. Also suggest ways to make my code more reliable and efficient."
+
+**Step 5: Improve your code.**
+
+Make the necessary corrections yourself. Run the failed test cases again and check whether your program now works correctly.
+
+### Final Reflection Questions
+
+Answer the following questions:
+
+1. How many test cases did AI generate?
+2. Did your program pass all the test cases on the first attempt?
+3. What was the most interesting error you discovered?
+4. Did AI identify any errors that you had not noticed?
+5. Did you agree with every suggestion made by AI? Explain.
+6. What changes did you make to your program after using AI?
+7. How did you verify that your final program was working correctly?
+
+**Remember:** AI is your coding assistant, not your replacement. Your responsibility is to understand, verify and improve the code.
+

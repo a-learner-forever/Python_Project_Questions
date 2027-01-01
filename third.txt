@@ -1,0 +1,95 @@
+Project scenario
+
+You are creating a Treasure Hunt Game in Python.
+
+The game generates random numbers, and players must solve mathematical challenges to collect treasure points.
+
+Each player gets 5 chances to find the correct mystery number. The game also keeps track of collected treasures, unique numbers, and player scores.
+
+Concepts to use
+
+Concept	How students will use it
+random	Generate mystery numbers and random rewards
+math	Calculate square roots and powers
+List	Store player scores and collected treasures
+Tuple	Store fixed treasure names and game settings
+Set	Store unique numbers collected by players
+
+Project requirements
+
+Task 1: Set up the game
+
+1. Import the random and math modules.
+2. Create a tuple containing these treasure names:
+("Gold", "Diamond", "Ruby", "Emerald", "Silver")
+
+3. Create another tuple containing the game settings:
+- Minimum mystery number: 1
+- Maximum mystery number: 100
+- Maximum attempts: 5
+4. Create an empty list called scores to store player scores.
+5. Create an empty set called collected_numbers to store unique numbers.
+
+Task 2: Generate the mystery number
+
+1. Generate a random number between 1 and 100.
+2. Ask the player to guess the mystery number.
+3. Give the player a maximum of 5 attempts.
+4. After every incorrect guess, display a hint:
+   - If the guess is too high, print "Try a smaller number!"
+   - If the guess is too low, print "Try a bigger number!"
+
+Task 3: Mathematical treasure challenge
+After the player finds the correct number, give them three mathematical challenges.
+
+Use the math module to calculate the following:
+1. Find the square root of the mystery number using math.sqrt().
+2. Calculate the square of the mystery number using math.pow().
+3. Calculate the factorial of a randomly generated number between 1 and 5 using math.factorial().
+
+Display all three results to the player.
+
+Bonus: Award 10 extra points if the player correctly answers a mathematical question about the mystery number.
+
+Task 4: Treasure collection
+
+Now the player gets to collect treasures!
+1. Randomly select 3 treasures from the treasure tuple.
+2. Store the selected treasures in a list called player_treasures.
+3. Display all collected treasures.
+4. Add the mystery number to the collected_numbers set.
+5. Generate 3 additional random numbers and add them to the same set.
+6. Display the set to show all unique numbers collected.
+
+Challenge: What happens if the same number is added to a set more than once?
+
+Task 5: Scoreboard
+
+Create a scoring system:
+- Finding the mystery number: 20 points.
+- Each remaining attempt: 5 points.
+- Completing the mathematical challenge: 10 bonus points.
+- Collecting each different treasure: 5 points.
+Store the final score in the scores list.
+
+Display:
+- Player name
+- Mystery number
+- Collected treasures
+- Unique collected numbers
+- Final score
+
+Task 6: Final game summary
+
+Display a final summary:
+1. Total number of players who have played.
+2. Highest score using max(scores).
+3. Lowest score using min(scores).
+4. Average score using sum(scores) / len(scores).
+
+Extra challenges (if students finish early)
+1. Allow the player to play the game again.
+2. Prevent the player from entering a number outside the range of 1–100.
+3. Use random.shuffle() to shuffle the treasure names.
+4. Find the number of unique treasures collected using len(set(player_treasures)).
+5. Display a special message if the player collects all five different treasures.

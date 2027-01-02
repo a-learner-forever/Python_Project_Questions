@@ -1,0 +1,90 @@
+Imagine you are a Python developer working for a bank. Your task is to develop a simple Bank Account Management System using Object-Oriented Programming.
+
+The system should allow customers to create bank accounts, deposit money, withdraw money, and check their account balance.
+
+Your program must protect sensitive account information using private variables.
+
+Requirements
+
+Task 1: Create a BankAccount class (5 minutes)
+Create a class named BankAccount.
+
+The class should have the following attributes:
+
+- account_holder – Stores the customer's name.
+- __balance – Stores the account balance (make it private).
+- __account_number – Stores the account number (make it private).
+
+Use the __init__() constructor to initialize these attributes.
+
+Task 2: Create the following methods (15 minutes)
+1. deposit(amount)
+- Accept an amount from the user.
+- If the amount is greater than zero, add it to the account balance.
+- Otherwise, display an invalid amount message.
+2. withdraw(amount)
+- Accept an amount from the user.
+- Check whether the amount is greater than zero.
+- Check whether the customer has sufficient balance.
+- If both conditions are satisfied, deduct the amount.
+- Otherwise, display an appropriate error message.
+3. check_balance()
+- Display the current account balance.
+- Do not allow direct access to the private balance variable.
+4. display_account_details()
+
+Display:
+- Account holder's name.
+- Account number.
+- Current balance.
+Task 3: Add a minimum balance rule (5 minutes)
+The bank requires every customer to maintain a minimum balance of ₹500.
+
+Modify your withdraw() method:
+- The customer cannot withdraw money if the remaining balance would be less than ₹500.
+- Display a suitable message if the withdrawal is not allowed.
+
+Task 4: Create objects and test the system (10 minutes)
+Create two different bank account objects:
+account1 = BankAccount("Rahul", 1001, 5000)
+account2 = BankAccount("Priya", 1002, 3000)
+
+
+Test the following operations:
+1. Rahul deposits ₹1,000.
+2. Priya withdraws ₹1,500.
+3. Rahul checks his balance.
+4. Priya tries to withdraw ₹2,000.
+5. Display the account details of both customers.
+
+
+Task 5: Add an extra feature (10 minutes)
+Choose any ONE feature:
+- Option A – Money Transfer: Create a method transfer_money() that transfers money from one account to another.
+- Option B – Account Status: Create a method that checks whether the account is active or inactive.
+- Option C – Transaction Counter: Keep track of how many successful deposits and withdrawals have taken place.
+
+
+Student submission rules
+1. Do not write the entire program inside the class constructor.
+2. Use separate methods for different operations.
+3. Do not directly access private variables outside the class.
+4. Create at least two objects.
+5. Make sure one customer's transactions do not affect the other customer's balance.
+
+Bonus challenge (if finished early)
+
+Create a menu-driven program:
+===== SMART BANKING SYSTEM =====
+
+1. Deposit Money
+2. Withdraw Money
+3. Check Balance
+4. Display Account Details
+5. Transfer Money
+6. Exit
+
+Enter your choice:
+
+
+The program should continue running until the customer chooses Exit.
